@@ -139,7 +139,7 @@
     "jsdom": "latest",
     "knip": "^5.70.1",
     "lint-staged": "^15.2.11",
-    "playwright": "^1.54.1",
+    "playwright": "^1.56.1",
     "postcss": "^8.5.6",
     "prettier": "latest",
     "prettier-plugin-tailwindcss": "latest",
